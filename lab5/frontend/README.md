@@ -13,3 +13,12 @@
 4. component can be called as html tags
    eg. <App/>, <Book/>,<User/>, <Product/>, </ProductList/>
 5. must be closed durning rendering
+
+useState-it is function of react pakage that will mananage page state 
+state means upadate on page(html) of anything like button click validation occur,variable value change extra it return
+to things--
+
+1. varaiblen 
+2. functions
+
+useEffect- it is a function in reat package that will automatically execute some code after page load it also contains a dependency array that will tell how many times ueseffect will use if it is blank then exeecute only ones
